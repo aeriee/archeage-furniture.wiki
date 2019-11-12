@@ -8,4 +8,4 @@
 
 ## [**Brown Hardwood Bed**](https://archeagecodex.com/us/item/4014/)
 
-![enter image description here](https://archeage.xlgames.com/board/attachments/8a948b8851601ca9015180bafa9a00bd)
+![enter image description here](https://i.imgur.com/fftdDE1.png)
